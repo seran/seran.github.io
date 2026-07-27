@@ -1,0 +1,28 @@
+---
+permalink: /blog/
+title: Blog
+description: Notes on software engineering, automated testing, and search-based security testing.
+---
+
+<header class="page-head">
+    <nav class="site-nav">
+        <a href="{{ site.baseurl }}/">&larr; Home</a>
+    </nav>
+    <h1>Blog</h1>
+    <p class="blurb">Notes on software engineering, automated testing, and search-based security testing.</p>
+</header>
+
+{% if site.posts.size > 0 %}
+<ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<section class="prose">
+    <p>Nothing here yet.</p>
+</section>
+{% endif %}

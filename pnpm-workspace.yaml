@@ -1,0 +1,6 @@
+# Single-package repo; this file only records the build-script policy.
+# @parcel/watcher (tailwind's local --watch) ships prebuilt binaries, so we
+# explicitly decline to run its native build script. This acknowledges the
+# decision and prevents pnpm's ERR_PNPM_IGNORED_BUILDS failure in CI.
+allowBuilds:
+  '@parcel/watcher': false

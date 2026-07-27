@@ -1,0 +1,31 @@
+title: Susruthan Seran
+email: mail@seran.dev
+description: >-
+  Susruthan Seran — senior software engineer and security researcher in Oslo, working where shipping and security overlap. PhD on search-based vulnerability detection in REST APIs.
+baseurl: ""
+url: "https://seran.dev"
+github_username: seran
+
+collections:
+  pages:
+    output: true
+
+defaults:
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - _tailwind/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
+  - mise.toml
+  - vendor/
+  - DESIGN.md
+  - README.md
+  - Makefile
