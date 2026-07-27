@@ -6,6 +6,8 @@ category: research
 title: Full Path Disclosure in InvoicePlane CRM
 ---
 
+[CVE-2021-29022](https://www.cve.org/CVERecord?id=CVE-2021-29022)
+
 ## Summary
 
 InvoicePlane is one of the popular open-source CRM. During the search for a PHP based open-source CRM in Github, this comes mostly within first ten.

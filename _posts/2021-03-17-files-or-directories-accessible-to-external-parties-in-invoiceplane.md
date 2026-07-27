@@ -6,6 +6,8 @@ category: research
 title: Files or Directories Accessible to External Parties in InvoicePlane CRM
 ---
 
+[CVE-2021-29024](https://www.cve.org/CVERecord?id=CVE-2021-29024) 
+
 ## Summary
 
 InvoicePlane is one of the popular open-source CRM. During the search for a PHP based open-source CRM in Github, this comes mostly within first ten.

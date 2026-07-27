@@ -6,6 +6,8 @@ category: research
 title: Weak Password Recovery Mechanism in InvoicePlane CRM
 ---
 
+[CVE-2021-29023](https://www.cve.org/CVERecord?id=CVE-2021-29023)
+
 ## Summary
 
 InvoicePlane is one of the popular open-source CRM. During the search for a PHP based open-source CRM in Github, this comes mostly within first ten.
