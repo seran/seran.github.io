@@ -1,5 +1,4 @@
 ---
-layout: post
 comments: true
 tag: cve, research
 category: research

@@ -1,0 +1,12 @@
+{{ define "main" }}
+<nav class="site-nav"><a href="/blog/">&larr; Blog</a></nav>
+
+<header class="post-head">
+    <h1>{{ .Title }}</h1>
+    <time class="meta" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+</header>
+
+<article class="prose post-body">
+    {{ .Content }}
+</article>
+{{ end }}

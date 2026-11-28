@@ -1,9 +1,5 @@
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+public/
+resources/
+.hugo_build.lock
 .idea
-node_modules
-assets/css/main.css
 .claude

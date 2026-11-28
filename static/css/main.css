@@ -1,0 +1,16 @@
+body {
+  font-family: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  line-height: 1.6;
+}
+code, pre, .meta {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.container {
+  max-width: 40rem;      /* about 65–75 characters per line */
+  margin: 0 auto;        /* center it */
+  padding: 0 1.25rem;    /* keep text off the screen edges on phones */
+}

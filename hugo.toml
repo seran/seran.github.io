@@ -1,0 +1,16 @@
+baseURL = "https://seran.dev/"
+title = "Susruthan Seran"
+languageCode = "en"
+disableKinds = ["taxonomy", "term", "rss", "sitemap"]
+
+[params]
+  description = "Susruthan Seran — senior software engineer and security researcher in Oslo, working where shipping and security overlap. PhD on search-based vulnerability detection in REST APIs."
+  author = "Susruthan Seran"
+
+# Read the date and slug from file names like 2021-03-17-my-post.md
+[frontmatter]
+  date = [":filename", ":default"]
+
+# Same post URLs as the Jekyll site: /research/2021/03/17/my-post.html
+[permalinks]
+  blog = "/research/:year/:month/:day/:slug.html"
